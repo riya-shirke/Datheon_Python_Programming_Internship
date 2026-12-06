@@ -1,0 +1,4 @@
+timestamp,ticker,company,sector,shares,buy_price,current_price,invested,current_value,gain_loss,gain_loss_pct
+2026-12-06 06:45:41,AAPL,Apple Inc.,Information Technology,10.0,150.0,345.87,1500.0,3458.7,1958.7,130.58
+2026-12-06 06:45:41,MSFT,Microsoft,Information Technology,5.0,300.0,450.0,1500.0,2250.0,750.0,50.0
+2026-12-06 06:45:41,TOTAL,,,,,,3000.0,5708.7,2708.7,90.29
